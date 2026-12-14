@@ -491,6 +491,7 @@ bags) shows up when opening the mailbox without waiting or doing `/reload`.
 |---|---|---|---|
 | `MAP_UPDATE_THREADS` | `MapUpdate.Threads` | 4 | Threads that update the maps. **Until 2026-09-01 it wrote `MapUpdateThreadCount`, which does not exist**: the server ran with 1 thread and one core at 93 %. With 4, the worldserver goes from 12 to 15 threads |
 | `VISIBILITY_DISTANCE_CONTINENTS` | `Visibility.Distance.Continents` | 160 | Yards up to which a player sees on the continents. The core brings 100; mod-world-bots drops bots at 250, so with 160 you run into them sooner. More = more objects to update per player; do not exceed 180 |
+| `BG_RANDOM_CHECK_MAP_MIN_PLAYERS` | `Battleground.Random.CheckMapMinPlayers` | 2 | Random battleground map according to the players present. 0 = any map; 1 = skip maps whose per-team minimum exceeds the smaller starting team; 2 = also look at the demand of the last random battleground in your bracket (under 30 min). With full teams it changes nothing |
 | `MYSQL_BUFFER_POOL_GB` | `innodb_buffer_pool_size` in `mysqld.cnf` | 4 | Written by phase 1 |
 | `BUILD_CORES` | (compilation) | `nproc - 1` | |
 
@@ -1637,6 +1638,13 @@ presets and a soft limiter; when off, the sound is untouched. The server's addon
 in "AddOns" on the character screen (only the mandatory ones start enabled). The game settings
 are kept in the browser.
 
+**Gamepad.** If you connect a gamepad (Xbox, PlayStation or any other with the browser's standard
+mapping), the game uses it with no setup: left stick to walk, right stick for the camera, A/B/X/Y
+for action slots 1–4 (with LB or RB held, 5–8 and 9–=), triggers for Tab (next target) and jump,
+Start for the menu, the d-pad for bags, map and zoom. Pressing the right stick turns on "cursor
+mode": that stick moves the cursor and A/B left- and right-click, to use menus and windows. The
+buttons are set in the `MANDO` table of `entrada.js`.
+
 `./install.sh --doctor` includes the `web-client` check (bridge active, `/play/`
 with COEP, build and manifest present).
 
@@ -1644,7 +1652,8 @@ Known limits: the first visit downloads a lot of data (an on-disk cache keeps it
 client there is no download), Ctrl+V and Ctrl+C work but Cmd+V on macOS does not, DivX video
 cinematics do not play, there is no reverb or voice chat, the IME composes (Chinese, Japanese,
 Korean) but the Spanish client font has no such characters and they show as `?`, and it has only
-been tested in desktop Chrome, Edge and Brave (Firefox, Safari, phones and gamepads are pending).
+been tested in desktop Chrome, Edge and Brave (Firefox, Safari and phones are pending; the gamepad is implemented and checked with a simulated
+gamepad, a physical one is yet to be tried).
 
 ### Known risks
 

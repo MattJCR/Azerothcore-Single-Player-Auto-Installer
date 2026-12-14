@@ -343,6 +343,7 @@ movimiento, reiniciar la IA, quitar las auras que se pierden al viajar, y
 | `BOTS_MIN` / `BOTS_MAX` | 200/250 → **400/500** | Que haya de dónde sacar bots de tu tramo sin vaciar el resto del mundo |
 | `BOT_ACTIVE_ALONE` | (dist) → expuesto, 10 | Sólo el 10 % simula lejos de ti: contiene el coste de 500 bots |
 | `VISIBILITY_DISTANCE_CONTINENTS` | (dist, 100) → **160** | Verlos antes de llegar a ellos |
+| `BG_RANDOM_CHECK_MAP_MIN_PLAYERS` | (dist, 0) → **2** | El campo aleatorio no elige un mapa que no cabe con los jugadores que hay |
 
 Y dos decisiones tomadas el 01/09: **respawn dinámico no** (se quiere respawn
 vanilla; si molesta la competencia por los bichos, `Respawn.DynamicRateCreature`)

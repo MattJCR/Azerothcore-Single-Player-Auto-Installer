@@ -1,0 +1,53 @@
+Licencia: GPL-2.0, la del proyecto que modifica (ver THIRD-PARTY-NOTICES.txt).
+
+Compatibilidad con el core nuevo: Unit::HasSpellCooldown ya no existe.
+
+Problema
+--------
+El core de mod-playerbots portó SpellHistory (azerothcore-wotlk #28578, 26/11/2026)
+y retiró Unit::HasSpellCooldown / Player::HasSpellCooldown. WintergraspTactics.cpp
+lo llama en dos sitios (AttackNearbyVehicle y VehicleFireSpells, sobre la base del
+vehiculo) y con el core nuevo no compila. mod-playerbots-wintergrasp no tiene
+upstream accesible (ver mirrors/), asi que no llegara arreglado de fuera.
+
+Solucion
+--------
+Sustituir base->HasSpellCooldown(id) y vehicleBase->HasSpellCooldown(id) por
+GetSpellHistory()->HasCooldown(id) (mismo criterio que usa mod-playerbots desde
+#3095, "migrate cooldowns to SpellHistory") e incluir SpellHistory.h. SOLO vale con
+el core nuevo: con el core anterior a #28578 no compila. Se instala a la vez que
+el avance del core (versions.lock).
+
+Escrito contra
+--------------
+mod-playerbots-wintergrasp @ f83696b2e236a5c779db329f8b0f8f9d6c16c4e1 (main)
+diff --git a/src/WintergraspTactics.cpp b/src/WintergraspTactics.cpp
+index 7d9e61a..3de95c1 100644
+--- a/src/WintergraspTactics.cpp
++++ b/src/WintergraspTactics.cpp
+@@ -43,6 +43,7 @@
+ #include "PathGenerator.h"
+ #include "PlayerbotAI.h"
+ #include "Playerbots.h"
++#include "SpellHistory.h"
+ #include "PositionValue.h"
+ #include "ScriptedGossip.h"
+ #include "Spell.h"
+@@ -1912,7 +1913,7 @@ bool PlayerbotsWintergrasp::AttackNearbyVehicle(Player* bot, PlayerbotAI* botAI)
+     for (uint32 spellId : vehicle->m_spells)
+     {
+         SpellInfo const* info = sSpellMgr->GetSpellInfo(spellId);
+-        if (!info || info->IsPassive() || info->IsPositive() || base->HasSpellCooldown(spellId))
++        if (!info || info->IsPassive() || info->IsPositive() || base->GetSpellHistory()->HasCooldown(spellId))
+             continue;
+         if (botAI->CanCastVehicleSpell(spellId, target) && botAI->CastVehicleSpell(spellId, target))
+             return true;
+@@ -3678,7 +3679,7 @@ static bool VehicleFireSpells(PlayerbotAI* botAI, Creature* creature,
+         for (uint32 i = 0; i < MAX_CREATURE_SPELLS; ++i)
+         {
+             uint32 spellId = creature->m_spells[i];
+-            if (!spellId || vehicleBase->HasSpellCooldown(spellId))
++            if (!spellId || vehicleBase->GetSpellHistory()->HasCooldown(spellId))
+                 continue;
+             SpellInfo const* info = sSpellMgr->GetSpellInfo(spellId);
+             if (!info || info->IsPassive())

@@ -482,6 +482,7 @@ bolsas llenas) aparece al abrir el buzón sin esperar ni hacer `/reload`.
 |---|---|---|---|
 | `MAP_UPDATE_THREADS` | `MapUpdate.Threads` | 4 | Hilos que actualizan los mapas. **Hasta el 01/09/2026 se escribía `MapUpdateThreadCount`, que no existe**: el servidor corría con 1 hilo y un núcleo al 93 %. Con 4, el worldserver pasa de 12 a 15 hilos |
 | `VISIBILITY_DISTANCE_CONTINENTS` | `Visibility.Distance.Continents` | 160 | Yardas hasta las que un jugador ve en los continentes. El core trae 100; mod-world-bots suelta bots a 250, así que con 160 te cruzas con ellos antes. Más = más objetos que actualizar por jugador; no pasar de 180 |
+| `BG_RANDOM_CHECK_MAP_MIN_PLAYERS` | `Battleground.Random.CheckMapMinPlayers` | 2 | Mapa del campo de batalla aleatorio según los jugadores que hay. 0 = cualquier mapa; 1 = descarta los mapas cuyo mínimo por bando supera al equipo menor que arranca; 2 = además mira la demanda del último campo aleatorio de tu tramo (menos de 30 min). Con equipos completos no cambia nada |
 | `MYSQL_BUFFER_POOL_GB` | `innodb_buffer_pool_size` en `mysqld.cnf` | 4 | Lo escribe la fase 1 |
 | `BUILD_CORES` | (compilación) | `nproc - 1` | |
 
@@ -1613,6 +1614,13 @@ preajustes y un limitador suave; apagado, el sonido no se toca. Los addons del s
 en «Accesorios» de la selección de personaje (sólo los obligatorios vienen activos). La
 configuración del juego se conserva en el navegador.
 
+**Mando.** Si conectas un mando (Xbox, PlayStation u otro con el mapa estándar del navegador), el juego
+lo usa sin configurar nada: palanca izquierda para andar, derecha para la cámara, A/B/X/Y para las
+casillas 1–4 (con LB o RB mantenido, 5–8 y 9–=), gatillos para Tab (siguiente objetivo) y saltar,
+Start para el menú, la cruceta para mochilas, mapa y zoom. Al pulsar la palanca derecha se activa el
+«modo cursor»: esa palanca mueve el cursor y A/B hacen clic izquierdo y derecho, para manejar menús
+y ventanas. Los botones se ajustan en la tabla `MANDO` de `entrada.js`.
+
 `./install.sh --doctor` incluye la comprobación `web-client` (puente activo,
 `/play/` con COEP, build y manifiesto presentes).
 
@@ -1620,7 +1628,8 @@ Límites conocidos: la primera visita descarga muchos datos (una caché en disco
 cliente local no hay descarga), Ctrl+V y Ctrl+C funcionan pero Cmd+V en macOS no, no se reproducen
 las cinemáticas de vídeo DivX, no hay reverberación ni chat de voz, el IME compone (chino, japonés,
 coreano) pero la fuente del cliente en español no tiene sus caracteres y salen como `?`, y sólo está
-probado en Chrome, Edge y Brave de escritorio (Firefox y Safari y los móviles o el mando, pendientes).
+probado en Chrome, Edge y Brave de escritorio (Firefox, Safari y los móviles, pendientes; el mando está implementado y comprobado con un mando
+simulado, falta probarlo con uno físico).
 
 ### Riesgos conocidos
 

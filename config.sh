@@ -1049,6 +1049,13 @@ MAP_UPDATE_THREADS=4
 # actualizar para cada jugador; 180 es un tope razonable.
 VISIBILITY_DISTANCE_CONTINENTS=160
 
+# Mapa del campo de batalla aleatorio según los jugadores que hay (Battleground.Random.CheckMapMinPlayers, core
+# del 04/12/2026). 0 = cualquier mapa (como antes); 1 = descarta los mapas cuyo mínimo por bando supera al equipo
+# más pequeño que arranca; 2 = además mira la demanda: el pico del equipo menor del último campo aleatorio de tu
+# tramo, si acabó hace menos de 30 min. Con equipos completos (queue-bots rellena hasta 10 por bando) no cambia
+# nada; sólo evita elegir, p. ej., Valle de Alterac con 5 por bando cuando faltan bots de tu tramo.
+BG_RANDOM_CHECK_MAP_MIN_PLAYERS=2
+
 # Tamaño del buffer pool de InnoDB en GB.
 # Recomendado: 25% de la RAM de la VM  (para 16 GB de VM → 4)
 MYSQL_BUFFER_POOL_GB=4

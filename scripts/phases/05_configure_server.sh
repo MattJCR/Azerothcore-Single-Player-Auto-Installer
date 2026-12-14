@@ -112,6 +112,8 @@ set_conf_value "$WS" "MapUpdate.Threads" "$MAP_UPDATE_THREADS"
 # Hasta dónde ve un jugador en los continentes. Va de la mano de mod-world-bots,
 # que suelta bots a 250 yardas: con los 100 del dist tardas en cruzarte con ellos.
 set_conf_value "$WS" "Visibility.Distance.Continents" "${VISIBILITY_DISTANCE_CONTINENTS:-100}"
+# Campo de batalla aleatorio: no elegir un mapa que no cabe con los jugadores que hay (core 04/12/2026).
+set_conf_value "$WS" "Battleground.Random.CheckMapMinPlayers" "${BG_RANDOM_CHECK_MAP_MIN_PLAYERS:-2}"
 
 # ── Modo en espera (WORLDSERVER_STANDBY) ──────────────────────────────────────
 # Con el modo en espera activo, systemd posee el puerto 8085 y se lo entrega al

@@ -1,22 +1,22 @@
 # MANIFEST.tsv — copias offline de los repositorios de terceros
-# Generado por ./install.sh --mirror el 2026-11-12 16:15:40
+# Generado por ./install.sh --mirror el 2026-12-14 11:15:27
 #
 # nombre                      	commit                                  	tamano      	fichero
-core	e7e2e288e7d9ec30e2dfe6f417178a95986fcbb2	224388461	core@e7e2e288e7d9.tar.gz	30355ac752b06b96e43afe2baf45fb264b579cca936da4b01bc5cc29a6142d7c	https://github.com/mod-playerbots/azerothcore-wotlk.git
+core	03fe795879c9b076116d7fcbc19499dfc871a48c	224684515	core@03fe795879c9.tar.gz	eed8b9164945e5fbaf37b8804bcd09847a8a785c7fade56153f25b945e70cf20	https://github.com/mod-playerbots/azerothcore-wotlk.git
 mod-1v1-arena	5ef5708d031f3b02283e6e599aa655bd320d904e	372516	mod-1v1-arena@5ef5708d031f.tar.gz	39dc3e18268c21c922bee24109fe297707c2c46084614f9b1b7acc1276670449	https://github.com/azerothcore/mod-1v1-arena.git
 mod-ah-bot-plus	f685832994c825f90aa5a3dc0e1620aa568e875b	468119	mod-ah-bot-plus@f685832994c8.tar.gz	e2dc60d56416b9de8ef5568fcdf18bbbd92b9bd1428826d6b123c4184eb0d2ea	https://github.com/NathanHandley/mod-ah-bot-plus.git
 mod-aoe-loot	957f9a1a686141d96c8b55e9431bfe2a0fb26e46	32950	mod-aoe-loot@957f9a1a6861.tar.gz	4ea384ed4a1a9bac7bba4b126ee302283140f9c7bd5f3b536e4b1555e6dbc970	https://github.com/azerothcore/mod-aoe-loot.git
-mod-autobalance	1d707cb61a0962ab01e4123681e2d3b66cc558a2	107942	mod-autobalance@1d707cb61a09.tar.gz	a2299294db704acd3a7471c01b31afc2f05ab97df34958f1fa104eda80e2129a	https://github.com/azerothcore/mod-autobalance.git
+mod-autobalance	b421245d7466eb423aa2c51a153de85bb62f1653	108035	mod-autobalance@b421245d7466.tar.gz	6b94e182aab0c732788eb7c1066b306e8ce19d15fe3658269fb82ebc1655aaf5	https://github.com/azerothcore/mod-autobalance.git
 mod-challenge-modes	1930525b9530d329cb9fe0504a3c9b5b40a12261	10752	mod-challenge-modes@1930525b9530.tar.gz	465dc529aa7f2255675d552da87e4f9429510e829b6513fef017bfab190f47e1	https://github.com/ZhengPeiRu21/mod-challenge-modes.git
 mod-congrats-on-level	925c2ae87c8a49983373da016a01338e7a8b63a9	19362	mod-congrats-on-level@925c2ae87c8a.tar.gz	f681d8beebd7fd5cbcb537d9d0ca2dde18b1683fe62960fbfbf5ffdd9a0e2b35	https://github.com/azerothcore/mod-congrats-on-level.git
-mod-dungeon-clear	484c802b2f4534a935b7d20cbb29e27d72d388e2	3392723	mod-dungeon-clear@484c802b2f45.tar.gz	aace36d3fd270b2f5fd2e4782f8b52764e860742e6cdd5eb0f154000b7bce1be	https://github.com/jrad7/mod-dungeon-clear.git
+mod-dungeon-clear	92b250f98829f3334f29fe9f68fef7e21f7d141e	3395668	mod-dungeon-clear@92b250f98829.tar.gz	d9a3e2bc821ac6813b0c9a931d416db78ddc5e95c6eb2ff0778d7dc99cb81761	https://github.com/jrad7/mod-dungeon-clear.git
 mod-dungeon-master	612eaf804cd7fc4af74fde66d376a571a5550077	86625	mod-dungeon-master@612eaf804cd7.tar.gz	f56ef9a78421703002ee769ade87562c0e583b8454218135035a191b303035c5	https://github.com/InstanceForge/mod-dungeon-master.git
 mod-guildhouse	0b3cc14e947a859f8a7751a10676107d6316275b	32680	mod-guildhouse@0b3cc14e947a.tar.gz	e000cdaea194472108490a6b9704420119ef75f7571db8659b255e2140d760fc	https://github.com/azerothcore/mod-guildhouse.git
 mod-guild-levels	f1ef557a7e93da13c69bc50e5ccd3bad49d199df	16881	mod-guild-levels@f1ef557a7e93.tar.gz	b5b4477c182afa248c5e24eb6ef3b57e63766c0ee245d5abe50fc7207cb575e3	https://github.com/Old-Man-Warcraft/mod-guild-levels.git
-mod-individual-progression	e1795553d381e561ab5f37585566c22e23cdff73	36313443	mod-individual-progression@e1795553d381.tar.gz	8715660303c65930edec96c5ec1947b060f21541a1c685da2a9ec3942076274b	https://github.com/ZhengPeiRu21/mod-individual-progression.git
+mod-individual-progression	6075543c588d60af6a543bb6892839d1fe2c8e44	36313473	mod-individual-progression@6075543c588d.tar.gz	3b1131109e178a84701522de94216fbce1e0a06e02a15276aa2f7e47272e6171	https://github.com/ZhengPeiRu21/mod-individual-progression.git
 mod-instanced-worldbosses	4c7a6310a748c199f79d7be2bbdcbc3191985bdc	11051	mod-instanced-worldbosses@4c7a6310a748.tar.gz	289b4e0635e6e6b8105fc8369675eeb65c9d87a38fef272a8393628f933ec4ab	https://github.com/azerothcore/mod-instanced-worldbosses.git
 mod-instance-reset	1e2c20770f40f5382348b7649291371f47c86812	8181	mod-instance-reset@1e2c20770f40.tar.gz	ba1db177e6e08598a3b54e76a6106c963ae5886da3cf1e2d7b2ade46b7d88bd6	https://github.com/azerothcore/mod-instance-reset.git
-mod-playerbots	405f81196161017eebae3ee7a612d786a3ed2a9d	21942082	mod-playerbots@405f81196161.tar.gz	a262dc74e57b68791a2dda9bd513f7502cd51fecfc845195b2537c5c7887f005	https://github.com/mod-playerbots/mod-playerbots.git
+mod-playerbots	b7425db68d1704f5630de7ade62395b6551fd643	22128242	mod-playerbots@b7425db68d17.tar.gz	cc11a79f08d66671b2af4da23fa7545837efcee5e56a53406f017d246d7faf1e	https://github.com/mod-playerbots/mod-playerbots.git
 mod-playerbots-wintergrasp	f83696b2e236a5c779db329f8b0f8f9d6c16c4e1	114297	mod-playerbots-wintergrasp@f83696b2e236.tar.gz	ec10b7c7f6c6bfc185e85b237e5ee88e9f08e46243f3b37e31fbcbad4ea0392d	https://github.com/vrzgames/mod-playerbots-wintergrasp.git
 mod-profession-experience	d1bd97085d27bb8de11d13af097d02460556b0f3	18666	mod-profession-experience@d1bd97085d27.tar.gz	9962bc1f79f0bc374531d9fd4698338e4d478a46e6ff0f6a73fec86e57e31431	https://github.com/Tereneckla/mod-profession-experience.git
 mod-quest-loot-party	c3955915c76d5a22a9d25a44482345d368a8de82	17311	mod-quest-loot-party@c3955915c76d.tar.gz	9cada6d38a28219f01a108927619048290abb282ad9eddd915d2c505009d1ac3	https://github.com/pangolp/mod-quest-loot-party.git
@@ -24,7 +24,7 @@ mod-racial-trait-swap	8ae1e6fab13b4660eed76aca8fce998a18343048	577568	mod-racial
 mod-random-enchants	6d49d64918f1e798490d0139038a33194fd294df	8679	mod-random-enchants@6d49d64918f1.tar.gz	a220fca15fa8dff99d8cc0a4cf36d6cf3f4df7ac747b89f838bce58589c11f9c	https://github.com/azerothcore/mod-random-enchants.git
 mod-reagent-bank	62c265338ceba10fb754394413e6c4c61cedf9de	7483	mod-reagent-bank@62c265338ceb.tar.gz	a5fa3d205fed8feee64065896ce40832b2b663f13d9cbdee283702bb9e7fbebb	https://github.com/ZhengPeiRu21/mod-reagent-bank.git
 mod-token-turnin	73e447c499751559549e129a39c58c42fe661e73	2468744	mod-token-turnin@73e447c49975.tar.gz	ec34485f6da447387a60b8239c3d8920afcae0dc2db30e6bd6eca050f0741c7d	https://github.com/Zerathane/mod-token-turnin.git
-mod-transmog	d309745c9151ff2ea4202204c1efa991848414bf	104790	mod-transmog@d309745c9151.tar.gz	6b93382e895f06fca5232c357aea32d7170466d5285dd8e62bbd2c58121b6020	https://github.com/azerothcore/mod-transmog.git
+mod-transmog	25574d157283bce6dec72bc993aea00db7e508ba	107413	mod-transmog@25574d157283.tar.gz	458814bce708b54e25e814e72a85a4f687dcbe227deee106039c8a5df5fe67c9	https://github.com/azerothcore/mod-transmog.git
 mod-war-effort	512a2dd97e6589482148ed870dc67e7292a8c5ac	23307	mod-war-effort@512a2dd97e65.tar.gz	3f54c3d783d3ca6ad0675ebabbdbd9594ee6036e2f7f7320fb30ba4b10890eb6	https://github.com/azerothcore/mod-war-effort.git
 mod-world-buff-bots	baae5656aa6a375e103bc83da8262f2061dbfcb6	4671	mod-world-buff-bots@baae5656aa6a.tar.gz	9b30dca36064ca7180809e0602609117f99721d0b5d7fdb56e31bb562b723a2c	https://github.com/Rockhopper1776/mod-world-buff-bots.git
 mod-arac	3f605e09c656eb3b620ef2d70c7ef61808c1cfb0	3035348	mod-arac@3f605e09c656.tar.gz	cac863706ddba3fcf372cae2a587b69442e6de8beeeeea06f6b17dd26de36e55	https://github.com/heyitsbench/mod-arac.git
